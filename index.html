@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>STRANGE ARCADE</title>
+  <meta name="description" content="4 experimental games that break the rules. Play Void, Decay, Chromatic, and Gravity Painter.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌀</text></svg>">
+</head>
+<body>
+  <div class="ambient">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <canvas id="stars"></canvas>
+
+  <header class="header">
+    <a href="/" class="logo">STRANGE<span>ARCADE</span></a>
+    <a href="#games" class="header-cta">Play</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-glitch" data-text="STRANGE ARCADE">STRANGE ARCADE</div>
+    <p class="hero-sub">4 games that don't play by the rules.</p>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section id="games" class="games">
+    <div class="games-grid">
+
+      <article class="card card-void" data-game="void">
+        <div class="card-visual">
+          <canvas class="card-canvas" data-preview="void"></canvas>
+        </div>
+        <div class="card-info">
+          <h2>VOID</h2>
+          <p>You are a black hole. Consume everything. Lose control.</p>
+          <span class="card-tag">Chaos Physics</span>
+        </div>
+      </article>
+
+      <article class="card card-decay" data-game="decay">
+        <div class="card-visual">
+          <canvas class="card-canvas" data-preview="decay"></canvas>
+        </div>
+        <div class="card-info">
+          <h2>DECAY</h2>
+          <p>Everything dies. You can't save it all. Try anyway.</p>
+          <span class="card-tag">Frantic Triage</span>
+        </div>
+      </article>
+
+      <article class="card card-chromatic" data-game="chromatic">
+        <div class="card-visual">
+          <canvas class="card-canvas" data-preview="chromatic"></canvas>
+        </div>
+        <div class="card-info">
+          <h2>CHROMATIC</h2>
+          <p>Shift your color. Only matching things are real.</p>
+          <span class="card-tag">Color Shift</span>
+        </div>
+      </article>
+
+      <article class="card card-gravity" data-game="gravity">
+        <div class="card-visual">
+          <canvas class="card-canvas" data-preview="gravity"></canvas>
+        </div>
+        <div class="card-info">
+          <h2>GRAVITY PAINTER</h2>
+          <p>Flip gravity. Paint with physics. Make art from chaos.</p>
+          <span class="card-tag">Physics Art</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <div class="modal" id="modal">
+    <div class="modal-chrome">
+      <div class="modal-top">
+        <h2 class="modal-title" id="modal-title"></h2>
+        <button class="modal-close" id="modal-close">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Strange Arcade &mdash; games that don't make sense until they do.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/void.js"></script>
+  <script src="js/decay.js"></script>
+  <script src="js/chromatic.js"></script>
+  <script src="js/gravity.js"></script>
+</body>
+</html>
